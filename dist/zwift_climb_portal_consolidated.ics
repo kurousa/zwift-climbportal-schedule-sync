@@ -7,456 +7,10 @@ X-WR-CALDESC:Zwift Climb Portal scheduled climbs scraped from ZwiftInsider
  .
 X-WR-CALNAME:Zwift Climb Portal
 BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col des Aravis / Hautacam / Old Willunga Hill
-DTSTART:20261101
-DTEND:20261102
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261101@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-01\n\n• Daily Climb (Watopia):
- \n  Col des Aravis\n  https://zwiftinsider.com/portal/col-des-aravis/\n\n
- • Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/p
- ortal/hautacam/\n\n• Climb of the Week (France):\n  Old Willunga Hill (2
- 50 XP)\n  https://zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule s
- ource: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Cote de Pike / Hautacam / Hardknott Pass (15k
-  Drops)
-DTSTART:20261102
-DTEND:20261103
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261102@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-02\n\n• Daily Climb (Watopia):
- \n  Cote de Pike\n  https://zwiftinsider.com/portal/cote-de-pike/\n\n• C
- limb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal
- /hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k Drops
- )\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule source: h
- ttps://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Pla d'Adet / Hautacam / Hardknott Pass (15k D
- rops)
-DTSTART:20261103
-DTEND:20261104
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261103@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-03\n\n• Daily Climb (Watopia):
- \n  Pla d'Adet\n  https://zwiftinsider.com/portal/pla-dadet/\n\n• Climb 
- of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal/haut
- acam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k Drops)\n  
- https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule source: https:
- //zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Hardknott Pass / Hautacam / Hardknott Pass (1
- 5k Drops)
-DTSTART:20261104
-DTEND:20261105
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261104@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-04\n\n• Daily Climb (Watopia):
- \n  Hardknott Pass\n  https://zwiftinsider.com/portal/hardknott-pass/\n\n
- • Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/p
- ortal/hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k 
- Drops)\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule sour
- ce: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Alto de Patios / Hautacam / Hardknott Pass (1
- 5k Drops)
-DTSTART:20261105
-DTEND:20261106
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261105@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-05\n\n• Daily Climb (Watopia):
- \n  Alto de Patios\n  https://zwiftinsider.com/portal/alto-de-patios/\n\n
- • Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/p
- ortal/hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k 
- Drops)\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule sour
- ce: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Côte de La Redoute / Hautacam / Hardknott Pa
- ss (15k Drops)
-DTSTART:20261106
-DTEND:20261107
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261106@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-06\n\n• Daily Climb (Watopia):
- \n  Côte de La Redoute\n  https://zwiftinsider.com/portal/cote-de-la-redo
- ute/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsid
- er.com/portal/hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pa
- ss (15k Drops)\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSched
- ule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Coll d'Ordino / Hautacam / Hardknott Pass (15
- k Drops)
-DTSTART:20261107
-DTEND:20261108
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261107@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-07\n\n• Daily Climb (Watopia):
- \n  Coll d'Ordino\n  https://zwiftinsider.com/portal/coll-dordino/\n\n• 
- Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/porta
- l/hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k Drop
- s)\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule source: 
- https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Old La Honda / Hautacam / Hardknott Pass (15k
-  Drops)
-DTSTART:20261108
-DTEND:20261109
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261108@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-08\n\n• Daily Climb (Watopia):
- \n  Old La Honda\n  https://zwiftinsider.com/portal/old-la-honda/\n\n• C
- limb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal
- /hautacam/\n\n• Climb of the Week (France):\n  Hardknott Pass (15k Drops
- )\n  https://zwiftinsider.com/portal/hardknott-pass/\n\nSchedule source: h
- ttps://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Oude Kwaremont / Hautacam / Old La Honda
-DTSTART:20261109
-DTEND:20261110
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261109@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-09\n\n• Daily Climb (Watopia):
- \n  Oude Kwaremont\n  https://zwiftinsider.com/portal/oude-kwaremont/\n\n
- • Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/p
- ortal/hautacam/\n\n• Climb of the Week (France):\n  Old La Honda (250 XP
- )\n  https://zwiftinsider.com/portal/old-la-honda/\n\nSchedule source: htt
- ps://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col de la Croix Saint-Robert / Hautacam / Old
-  La Honda
-DTSTART:20261110
-DTEND:20261111
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261110@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-10\n\n• Daily Climb (Watopia):
- \n  Col de la Croix Saint-Robert\n  https://zwiftinsider.com/portal/col-de
- -la-croix-saint-robert/\n\n• Climb of the Month (France):\n  Hautacam\n 
-  https://zwiftinsider.com/portal/hautacam/\n\n• Climb of the Week (Franc
- e):\n  Old La Honda (250 XP)\n  https://zwiftinsider.com/portal/old-la-hon
- da/\n\nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col du Rosier / Hautacam / Old La Honda
-DTSTART:20261111
-DTEND:20261112
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261111@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-11\n\n• Daily Climb (Watopia):
- \n  Col du Rosier\n  https://zwiftinsider.com/portal/col-du-rosier/\n\n•
-  Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/port
- al/hautacam/\n\n• Climb of the Week (France):\n  Old La Honda (250 XP)\n
-   https://zwiftinsider.com/portal/old-la-honda/\n\nSchedule source: https:
- //zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col de la Madone / Hautacam / Old La Honda
-DTSTART:20261112
-DTEND:20261113
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261112@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-12\n\n• Daily Climb (Watopia):
- \n  Col de la Madone\n  https://zwiftinsider.com/portal/col-de-la-madone/
- \n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.c
- om/portal/hautacam/\n\n• Climb of the Week (France):\n  Old La Honda (25
- 0 XP)\n  https://zwiftinsider.com/portal/old-la-honda/\n\nSchedule source:
-  https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Mt. Hamilton / Hautacam / Old La Honda
-DTSTART:20261113
-DTEND:20261114
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261113@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-13\n\n• Daily Climb (Watopia):
- \n  Mt. Hamilton\n  https://zwiftinsider.com/portal/mt-hamilton/\n\n• Cl
- imb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal/
- hautacam/\n\n• Climb of the Week (France):\n  Old La Honda (250 XP)\n  h
- ttps://zwiftinsider.com/portal/old-la-honda/\n\nSchedule source: https://z
- wiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col du Tourmalet / Hautacam / Old La Honda
-DTSTART:20261114
-DTEND:20261115
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261114@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-14\n\n• Daily Climb (Watopia):
- \n  Col du Tourmalet\n  https://zwiftinsider.com/portal/col-du-tourmalet/
- \n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.c
- om/portal/hautacam/\n\n• Climb of the Week (France):\n  Old La Honda (25
- 0 XP)\n  https://zwiftinsider.com/portal/old-la-honda/\n\nSchedule source:
-  https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col du Galibier (Valloire) / Hautacam / Old L
- a Honda
-DTSTART:20261115
-DTEND:20261116
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261115@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-15\n\n• Daily Climb (Watopia):
- \n  Col du Galibier (Valloire)\n  https://zwiftinsider.com/portal/col-du-g
- alibier-valloire/\n\n• Climb of the Month (France):\n  Hautacam\n  https
- ://zwiftinsider.com/portal/hautacam/\n\n• Climb of the Week (France):\n 
-  Old La Honda (250 XP)\n  https://zwiftinsider.com/portal/old-la-honda/\n
- \nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Côte des Forche / Hautacam / Côte de La Red
- oute
-DTSTART:20261116
-DTEND:20261117
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261116@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-16\n\n• Daily Climb (Watopia):
- \n  Côte des Forche\n  https://zwiftinsider.com/portal/cote-des-forche/\n
- \n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com
- /portal/hautacam/\n\n• Climb of the Week (France):\n  Côte de La Redout
- e (250 XP)\n  https://zwiftinsider.com/portal/cote-de-la-redoute/\n\nSched
- ule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Montée du Chinaillon / Hautacam / Côte de L
- a Redoute
-DTSTART:20261117
-DTEND:20261118
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261117@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-17\n\n• Daily Climb (Watopia):
- \n  Montée du Chinaillon\n  https://zwiftinsider.com/portal/montee-du-chi
- naillon/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwifti
- nsider.com/portal/hautacam/\n\n• Climb of the Week (France):\n  Côte de
-  La Redoute (250 XP)\n  https://zwiftinsider.com/portal/cote-de-la-redoute
- /\n\nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col de Peyresourde (Avajan) / Hautacam / Côt
- e de La Redoute
-DTSTART:20261118
-DTEND:20261119
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261118@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-18\n\n• Daily Climb (Watopia):
- \n  Col de Peyresourde (Avajan)\n  https://zwiftinsider.com/portal/col-de-
- peyresourde-avajan/\n\n• Climb of the Month (France):\n  Hautacam\n  htt
- ps://zwiftinsider.com/portal/hautacam/\n\n• Climb of the Week (France):
- \n  Côte de La Redoute (250 XP)\n  https://zwiftinsider.com/portal/cote-d
- e-la-redoute/\n\nSchedule source: https://zwiftinsider.com/climb-portal-sc
- hedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Cote de Trebiac / Hautacam / Côte de La Redo
- ute
-DTSTART:20261119
-DTEND:20261120
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261119@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-19\n\n• Daily Climb (Watopia):
- \n  Cote de Trebiac\n  https://zwiftinsider.com/portal/cote-de-trebiac/\n
- \n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com
- /portal/hautacam/\n\n• Climb of the Week (France):\n  Côte de La Redout
- e (250 XP)\n  https://zwiftinsider.com/portal/cote-de-la-redoute/\n\nSched
- ule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] La Super Planche des Belles Filles / Hautacam
-  / Côte de La Redoute
-DTSTART:20261120
-DTEND:20261121
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261120@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-20\n\n• Daily Climb (Watopia):
- \n  La Super Planche des Belles Filles\n  https://zwiftinsider.com/portal/
- la-super-planche-des-belles-filles/\n\n• Climb of the Month (France):\n 
-  Hautacam\n  https://zwiftinsider.com/portal/hautacam/\n\n• Climb of the
-  Week (France):\n  Côte de La Redoute (250 XP)\n  https://zwiftinsider.co
- m/portal/cote-de-la-redoute/\n\nSchedule source: https://zwiftinsider.com/
- climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Old Willunga Hill / Hautacam / Côte de La Re
- doute
-DTSTART:20261121
-DTEND:20261122
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261121@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-21\n\n• Daily Climb (Watopia):
- \n  Old Willunga Hill\n  https://zwiftinsider.com/portal/old-willunga-hill
- /\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.
- com/portal/hautacam/\n\n• Climb of the Week (France):\n  Côte de La Red
- oute (250 XP)\n  https://zwiftinsider.com/portal/cote-de-la-redoute/\n\nSc
- hedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Poggio / Norton Summit / Hautacam / Côte de 
- La Redoute
-DTSTART:20261122
-DTEND:20261123
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261122@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-22\n\n• Daily Climb (Watopia):
- \n  Poggio\n  https://zwiftinsider.com/portal/poggio/\n\n• Daily Climb (
- Watopia):\n  Norton Summit\n  https://zwiftinsider.com/portal/norton-summi
- t/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider
- .com/portal/hautacam/\n\n• Climb of the Week (France):\n  Côte de La Re
- doute (250 XP)\n  https://zwiftinsider.com/portal/cote-de-la-redoute/\n\nS
- chedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col de la Couillole / Hautacam / Pas de Peyro
- l/Puy Mary
-DTSTART:20261123
-DTEND:20261124
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261123@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-23\n\n• Daily Climb (Watopia):
- \n  Col de la Couillole\n  https://zwiftinsider.com/portal/col-de-la-couil
- lole/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsi
- der.com/portal/hautacam/\n\n• Climb of the Week (France):\n  Pas de Peyr
- ol/Puy Mary (500 XP)\n  https://zwiftinsider.com/portal/pas-de-peyrol-puy-
- mary/\n\nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Pas de Peyrol/Puy Mary / Hautacam / Pas de Pe
- yrol/Puy Mary
-DTSTART:20261124
-DTEND:20261125
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261124@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-24\n\n• Daily Climb (Watopia):
- \n  Pas de Peyrol/Puy Mary\n  https://zwiftinsider.com/portal/pas-de-peyro
- l-puy-mary/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwi
- ftinsider.com/portal/hautacam/\n\n• Climb of the Week (France):\n  Pas d
- e Peyrol/Puy Mary (500 XP)\n  https://zwiftinsider.com/portal/pas-de-peyro
- l-puy-mary/\n\nSchedule source: https://zwiftinsider.com/climb-portal-sche
- dule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col du Platzerwasel / Hautacam / Pas de Peyro
- l/Puy Mary
-DTSTART:20261125
-DTEND:20261126
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261125@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-25\n\n• Daily Climb (Watopia):
- \n  Col du Platzerwasel\n  https://zwiftinsider.com/portal/col-du-platzerw
- asel/\n\n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsi
- der.com/portal/hautacam/\n\n• Climb of the Week (France):\n  Pas de Peyr
- ol/Puy Mary (500 XP)\n  https://zwiftinsider.com/portal/pas-de-peyrol-puy-
- mary/\n\nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] La Laguna Negra / Hautacam / Pas de Peyrol/Pu
- y Mary
-DTSTART:20261126
-DTEND:20261127
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261126@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-26\n\n• Daily Climb (Watopia):
- \n  La Laguna Negra\n  https://zwiftinsider.com/portal/la-laguna-negra/\n
- \n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com
- /portal/hautacam/\n\n• Climb of the Week (France):\n  Pas de Peyrol/Puy 
- Mary (500 XP)\n  https://zwiftinsider.com/portal/pas-de-peyrol-puy-mary/\n
- \nSchedule source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Poggio / Hautacam / Pas de Peyrol/Puy Mary
-DTSTART:20261127
-DTEND:20261128
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261127@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-27\n\n• Daily Climb (Watopia):
- \n  Poggio\n  https://zwiftinsider.com/portal/poggio/\n\n• Climb of the 
- Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal/hautacam/\n
- \n• Climb of the Week (France):\n  Pas de Peyrol/Puy Mary (500 XP)\n  ht
- tps://zwiftinsider.com/portal/pas-de-peyrol-puy-mary/\n\nSchedule source: 
- https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col d’Aspin / Hautacam / Pas de Peyrol/Puy 
- Mary
-DTSTART:20261128
-DTEND:20261129
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261128@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-28\n\n• Daily Climb (Watopia):
- \n  Col d’Aspin\n  https://zwiftinsider.com/portal/col-daspin/\n\n• Cl
- imb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com/portal/
- hautacam/\n\n• Climb of the Week (France):\n  Pas de Peyrol/Puy Mary (50
- 0 XP)\n  https://zwiftinsider.com/portal/pas-de-peyrol-puy-mary/\n\nSchedu
- le source: https://zwiftinsider.com/climb-portal-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Col du Galibier (Lautaret) / Hautacam / Pas d
- e Peyrol/Puy Mary
-DTSTART:20261129
-DTEND:20261130
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261129@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-29\n\n• Daily Climb (Watopia):
- \n  Col du Galibier (Lautaret)\n  https://zwiftinsider.com/portal/col-du-g
- alibier-lautaret/\n\n• Climb of the Month (France):\n  Hautacam\n  https
- ://zwiftinsider.com/portal/hautacam/\n\n• Climb of the Week (France):\n 
-  Pas de Peyrol/Puy Mary (500 XP)\n  https://zwiftinsider.com/portal/pas-de
- -peyrol-puy-mary/\n\nSchedule source: https://zwiftinsider.com/climb-porta
- l-schedule/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zwift Climb Portal] Cote de Domancy / Hautacam
-DTSTART:20261130
-DTEND:20261201
-DTSTAMP:20261201T082117Z
-UID:zwift-climb-consolidated-20261130@climbportal
-CATEGORIES:Zwift,Cycling
-DESCRIPTION:Zwift Climb Portal - 2026-11-30\n\n• Daily Climb (Watopia):
- \n  Cote de Domancy\n  https://zwiftinsider.com/portal/cote-de-domancy/\n
- \n• Climb of the Month (France):\n  Hautacam\n  https://zwiftinsider.com
- /portal/hautacam/\n\nSchedule source: https://zwiftinsider.com/climb-porta
- l-schedule/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Montée du Chinaillon / Col du Télégraphe
 DTSTART:20261201
 DTEND:20261202
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261201@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-01\n\n• Daily Climb (Watopia):
@@ -469,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cipressa / Col du Télégraphe
 DTSTART:20261202
 DTEND:20261203
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261202@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-02\n\n• Daily Climb (Watopia):
@@ -482,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Bealach na Ba / Col du Télégraphe
 DTSTART:20261203
 DTEND:20261204
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261203@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-03\n\n• Daily Climb (Watopia):
@@ -495,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Old la Honda / Col du Télégraphe
 DTSTART:20261204
 DTEND:20261205
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261204@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-04\n\n• Daily Climb (Watopia):
@@ -508,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Madone / Col du Télégraphe
 DTSTART:20261205
 DTEND:20261206
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261205@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-05\n\n• Daily Climb (Watopia):
@@ -521,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col du Tourmalet / Col du Télégraphe
 DTSTART:20261206
 DTEND:20261207
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261206@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-06\n\n• Daily Climb (Watopia):
@@ -534,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cote de Pike / Col du Télégraphe
 DTSTART:20261207
 DTEND:20261208
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261207@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-07\n\n• Daily Climb (Watopia):
@@ -546,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Puy de Dome / Col du Télégraphe
 DTSTART:20261208
 DTEND:20261209
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261208@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-08\n\n• Daily Climb (Watopia):
@@ -559,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de Platzerwasel / Col du Télégraphe
 DTSTART:20261209
 DTEND:20261210
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261209@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-09\n\n• Daily Climb (Watopia):
@@ -572,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Old Willunga Hill / Col du Télégraphe
 DTSTART:20261210
 DTEND:20261211
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261210@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-10\n\n• Daily Climb (Watopia):
@@ -585,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Laguna Negra / Col du Télégraphe
 DTSTART:20261211
 DTEND:20261212
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261211@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-11\n\n• Daily Climb (Watopia):
@@ -598,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Crow Road / Col du Télégraphe
 DTSTART:20261212
 DTEND:20261213
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261212@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-12\n\n• Daily Climb (Watopia):
@@ -612,7 +166,7 @@ SUMMARY:[Zwift Climb Portal] Col de Peyresourde (Avajan) / Col du Télégr
  aphe
 DTSTART:20261213
 DTEND:20261214
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261213@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-13\n\n• Daily Climb (Watopia):
@@ -625,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Pla d'Adet / Col du Télégraphe
 DTSTART:20261214
 DTEND:20261215
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261214@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-14\n\n• Daily Climb (Watopia):
@@ -638,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Côte des Forche / Col du Télégraphe
 DTSTART:20261215
 DTEND:20261216
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261215@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-15\n\n• Daily Climb (Watopia):
@@ -651,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col du Rosier / Col du Télégraphe
 DTSTART:20261216
 DTEND:20261217
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261216@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-16\n\n• Daily Climb (Watopia):
@@ -664,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Isola 2000 / Col du Télégraphe
 DTSTART:20261217
 DTEND:20261218
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261217@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-17\n\n• Daily Climb (Watopia):
@@ -677,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Couillole / Col du Télégraphe
 DTSTART:20261218
 DTEND:20261219
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261218@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-18\n\n• Daily Climb (Watopia):
@@ -690,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Turbie/Col d'Eze / Col du Télégraphe
 DTSTART:20261219
 DTEND:20261220
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261219@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-19\n\n• Daily Climb (Watopia):
@@ -703,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Gotthard Pass / Col du Télégraphe
 DTSTART:20261220
 DTEND:20261221
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261220@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-20\n\n• Daily Climb (Watopia):
@@ -716,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Oude Kwaremont / Col du Télégraphe
 DTSTART:20261221
 DTEND:20261222
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261221@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-21\n\n• Daily Climb (Watopia):
@@ -729,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Poggio / Col du Télégraphe
 DTSTART:20261222
 DTEND:20261223
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261222@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-22\n\n• Daily Climb (Watopia):
@@ -742,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Alto de Patios / Col du Télégraphe
 DTSTART:20261223
 DTEND:20261224
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261223@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-23\n\n• Daily Climb (Watopia):
@@ -755,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Hardknott Pass / Col du Télégraphe
 DTSTART:20261224
 DTEND:20261225
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261224@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-24\n\n• Daily Climb (Watopia):
@@ -768,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Rocacorba / Col du Télégraphe
 DTSTART:20261225
 DTEND:20261226
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261225@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-25\n\n• Daily Climb (Watopia):
@@ -781,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Super Planche / Col du Télégraphe
 DTSTART:20261226
 DTEND:20261227
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261226@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-26\n\n• Daily Climb (Watopia):
@@ -794,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Lagos de Covadonga / Col du Télégraphe
 DTSTART:20261227
 DTEND:20261228
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261227@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-27\n\n• Daily Climb (Watopia):
@@ -807,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cote de Domancy / Col du Télégraphe
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261228@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-28\n\n• Daily Climb (Watopia):
@@ -820,7 +374,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Croix de Fer / Col du Télégraphe
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261229@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-29\n\n• Daily Climb (Watopia):
@@ -834,7 +388,7 @@ SUMMARY:[Zwift Climb Portal] Col du Galibier (Valloire) / Col du Télégra
  phe
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261230@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-30\n\n• Daily Climb (Watopia):
@@ -847,7 +401,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Mûr De Bretagne / Col du Télégraphe
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261201T082117Z
+DTSTAMP:20261202T145414Z
 UID:zwift-climb-consolidated-20261231@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-31\n\n• Daily Climb (Watopia):
@@ -855,5 +409,410 @@ DESCRIPTION:Zwift Climb Portal - 2026-12-31\n\n• Daily Climb (Watopia):
  \n• Climb of the Month (France):\n  Col du Télégraphe\n  https://zwift
  insider.com/portal/col-du-telegraphe/\n\nSchedule source: https://zwiftins
  ider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Norton Summit / Old Willunga Hill
+DTSTART:20270101
+DTEND:20270102
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270101@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-01\n\n• Daily Climb (Watopia):
+ \n  Norton Summit\n  https://zwiftinsider.com/portal/norton-summit/\n\n•
+  Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider
+ .com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.co
+ m/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Cipressa / Old Willunga Hill
+DTSTART:20270102
+DTEND:20270103
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270102@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-02\n\n• Daily Climb (Watopia):
+ \n  Cipressa\n  https://zwiftinsider.com/portal/cipressa/\n\n• Climb of 
+ the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/porta
+ l/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/climb-po
+ rtal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Poggio / Old Willunga Hill
+DTSTART:20270103
+DTEND:20270104
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270103@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-03\n\n• Daily Climb (Watopia):
+ \n  Poggio\n  https://zwiftinsider.com/portal/poggio/\n\n• Climb of the 
+ Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/portal/ol
+ d-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/climb-portal
+ -schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Trollstigen / Old Willunga Hill
+DTSTART:20270104
+DTEND:20270105
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270104@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-04\n\n• Daily Climb (Watopia):
+ \n  Trollstigen\n  https://zwiftinsider.com/portal/trollstigen/\n\n• Cli
+ mb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com
+ /portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/cl
+ imb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Coll d'Ordino / Old Willunga Hill
+DTSTART:20270105
+DTEND:20270106
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270105@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-05\n\n• Daily Climb (Watopia):
+ \n  Coll d'Ordino\n  https://zwiftinsider.com/portal/coll-dordino/\n\n• 
+ Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.
+ com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com
+ /climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col des Aravis / Old Willunga Hill
+DTSTART:20270106
+DTEND:20270107
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270106@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-06\n\n• Daily Climb (Watopia):
+ \n  Col des Aravis\n  https://zwiftinsider.com/portal/col-des-aravis/\n\n
+ • Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsi
+ der.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider
+ .com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col d'Aspin / Old Willunga Hill
+DTSTART:20270107
+DTEND:20270108
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270107@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-07\n\n• Daily Climb (Watopia):
+ \n  Col d'Aspin\n  https://zwiftinsider.com/portal/col-daspin/\n\n• Clim
+ b of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/
+ portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/cli
+ mb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col du Galibier (Lautaret) / Old Willunga Hil
+ l
+DTSTART:20270108
+DTEND:20270109
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270108@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-08\n\n• Daily Climb (Watopia):
+ \n  Col du Galibier (Lautaret)\n  https://zwiftinsider.com/portal/col-du-g
+ alibier-lautaret/\n\n• Climb of the Month (France):\n  Old Willunga Hill
+ \n  https://zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source:
+  https://zwiftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Mt Fuji / Old Willunga Hill
+DTSTART:20270109
+DTEND:20270110
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270109@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-09\n\n• Daily Climb (Watopia):
+ \n  Mt Fuji\n  https://zwiftinsider.com/portal/mt-fuji/\n\n• Climb of th
+ e Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/portal/
+ old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/climb-port
+ al-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Mt Hamilton / Old Willunga Hill
+DTSTART:20270110
+DTEND:20270111
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270110@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-10\n\n• Daily Climb (Watopia):
+ \n  Mt Hamilton\n  https://zwiftinsider.com/portal/mt-hamilton/\n\n• Cli
+ mb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com
+ /portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/cl
+ imb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Oude Kwaremont / Old Willunga Hill
+DTSTART:20270111
+DTEND:20270112
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270111@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-11\n\n• Daily Climb (Watopia):
+ \n  Oude Kwaremont\n  https://zwiftinsider.com/portal/oude-kwaremont/\n\n
+ • Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsi
+ der.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider
+ .com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Hautacam / Old Willunga Hill
+DTSTART:20270112
+DTEND:20270113
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270112@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-12\n\n• Daily Climb (Watopia):
+ \n  Hautacam\n  https://zwiftinsider.com/portal/hautacam/\n\n• Climb of 
+ the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/porta
+ l/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/climb-po
+ rtal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col de la Madeleine / Old Willunga Hill
+DTSTART:20270113
+DTEND:20270114
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270113@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-13\n\n• Daily Climb (Watopia):
+ \n  Col de la Madeleine\n  https://zwiftinsider.com/portal/col-de-la-madel
+ eine/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://
+ zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwi
+ ftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col de la Croix Saint-Robert / Old Willunga H
+ ill
+DTSTART:20270114
+DTEND:20270115
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270114@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-14\n\n• Daily Climb (Watopia):
+ \n  Col de la Croix Saint-Robert\n  https://zwiftinsider.com/portal/col-de
+ -la-croix-saint-robert/\n\n• Climb of the Month (France):\n  Old Willung
+ a Hill\n  https://zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule s
+ ource: https://zwiftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] La Laguna Negra / Old Willunga Hill
+DTSTART:20270115
+DTEND:20270116
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270115@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-15\n\n• Daily Climb (Watopia):
+ \n  La Laguna Negra\n  https://zwiftinsider.com/portal/la-laguna-negra/\n
+ \n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftin
+ sider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsid
+ er.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Lagos de Covadonga / Old Willunga Hill
+DTSTART:20270116
+DTEND:20270117
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270116@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-16\n\n• Daily Climb (Watopia):
+ \n  Lagos de Covadonga\n  https://zwiftinsider.com/portal/lagos-de-covadon
+ ga/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zw
+ iftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwift
+ insider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Cote de Trebiac / Old Willunga Hill
+DTSTART:20270117
+DTEND:20270118
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270117@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-17\n\n• Daily Climb (Watopia):
+ \n  Cote de Trebiac\n  https://zwiftinsider.com/portal/cote-de-trebiac/\n
+ \n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftin
+ sider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsid
+ er.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Crow Road / Old Willunga Hill
+DTSTART:20270118
+DTEND:20270119
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270118@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-18\n\n• Daily Climb (Watopia):
+ \n  Crow Road\n  https://zwiftinsider.com/portal/crow-road/\n\n• Climb o
+ f the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com/por
+ tal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/climb-
+ portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Puy de Dome / Old Willunga Hill
+DTSTART:20270119
+DTEND:20270120
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270119@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-19\n\n• Daily Climb (Watopia):
+ \n  Puy de Dome\n  https://zwiftinsider.com/portal/puy-de-dome/\n\n• Cli
+ mb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.com
+ /portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/cl
+ imb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Gotthard Pass / Old Willunga Hill
+DTSTART:20270120
+DTEND:20270121
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270120@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-20\n\n• Daily Climb (Watopia):
+ \n  Gotthard Pass\n  https://zwiftinsider.com/portal/gotthard-pass/\n\n•
+  Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider
+ .com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.co
+ m/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Côte des Forche / Old Willunga Hill
+DTSTART:20270121
+DTEND:20270122
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270121@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-21\n\n• Daily Climb (Watopia):
+ \n  Côte des Forche\n  https://zwiftinsider.com/portal/cote-des-forche/\n
+ \n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftin
+ sider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsid
+ er.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Old la Honda / Old Willunga Hill
+DTSTART:20270122
+DTEND:20270123
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270122@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-22\n\n• Daily Climb (Watopia):
+ \n  Old la Honda\n  https://zwiftinsider.com/portal/old-la-honda/\n\n• C
+ limb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider.c
+ om/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.com/
+ climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col du Télégraphe / Old Willunga Hill
+DTSTART:20270123
+DTEND:20270124
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270123@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-23\n\n• Daily Climb (Watopia):
+ \n  Col du Télégraphe\n  https://zwiftinsider.com/portal/col-du-telegrap
+ he/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zw
+ iftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwift
+ insider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Mûr De Bretagne / Old Willunga Hill
+DTSTART:20270124
+DTEND:20270125
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270124@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-24\n\n• Daily Climb (Watopia):
+ \n  Mûr De Bretagne\n  https://zwiftinsider.com/portal/mur-de-bretagne/\n
+ \n• Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftin
+ sider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsid
+ er.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Côte de la Redoute / Old Willunga Hill
+DTSTART:20270125
+DTEND:20270126
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270125@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-25\n\n• Daily Climb (Watopia):
+ \n  Côte de la Redoute\n  https://zwiftinsider.com/portal/cote-de-la-redo
+ ute/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://z
+ wiftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwif
+ tinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Cheddar Gorge / Old Willunga Hill
+DTSTART:20270126
+DTEND:20270127
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270126@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-26\n\n• Daily Climb (Watopia):
+ \n  Cheddar Gorge\n  https://zwiftinsider.com/portal/cheddar-gorge/\n\n•
+  Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider
+ .com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.co
+ m/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] La Super Planche / Old Willunga Hill
+DTSTART:20270127
+DTEND:20270128
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270127@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-27\n\n• Daily Climb (Watopia):
+ \n  La Super Planche\n  https://zwiftinsider.com/portal/la-super-planche-d
+ es-belles-filles/\n\n• Climb of the Month (France):\n  Old Willunga Hill
+ \n  https://zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source:
+  https://zwiftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Montée du Chinaillon / Old Willunga Hill
+DTSTART:20270128
+DTEND:20270129
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270128@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-28\n\n• Daily Climb (Watopia):
+ \n  Montée du Chinaillon\n  https://zwiftinsider.com/portal/montee-du-chi
+ naillon/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https
+ ://zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://
+ zwiftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col de la Couillole / Old Willunga Hill
+DTSTART:20270129
+DTEND:20270130
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270129@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-29\n\n• Daily Climb (Watopia):
+ \n  Col de la Couillole\n  https://zwiftinsider.com/portal/col-de-la-couil
+ lole/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://
+ zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwi
+ ftinsider.com/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Bealach na Ba / Old Willunga Hill
+DTSTART:20270130
+DTEND:20270131
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270130@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-30\n\n• Daily Climb (Watopia):
+ \n  Bealach na Ba\n  https://zwiftinsider.com/portal/bealach-na-ba/\n\n•
+  Climb of the Month (France):\n  Old Willunga Hill\n  https://zwiftinsider
+ .com/portal/old-willunga-hill/\n\nSchedule source: https://zwiftinsider.co
+ m/climb-portal-schedule/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Zwift Climb Portal] Col de Platzerwasel / Old Willunga Hill
+DTSTART:20270131
+DTEND:20270201
+DTSTAMP:20261202T145414Z
+UID:zwift-climb-consolidated-20270131@climbportal
+CATEGORIES:Zwift,Cycling
+DESCRIPTION:Zwift Climb Portal - 2027-01-31\n\n• Daily Climb (Watopia):
+ \n  Col de Platzerwasel\n  https://zwiftinsider.com/portal/col-du-platzerw
+ asel/\n\n• Climb of the Month (France):\n  Old Willunga Hill\n  https://
+ zwiftinsider.com/portal/old-willunga-hill/\n\nSchedule source: https://zwi
+ ftinsider.com/climb-portal-schedule/
 END:VEVENT
 END:VCALENDAR
