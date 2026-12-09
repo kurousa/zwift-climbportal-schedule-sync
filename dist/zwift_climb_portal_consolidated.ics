@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Montée du Chinaillon / Col du Télégraphe
 DTSTART:20261201
 DTEND:20261202
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261201@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-01\n\n• Daily Climb (Watopia):
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cipressa / Col du Télégraphe
 DTSTART:20261202
 DTEND:20261203
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261202@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-02\n\n• Daily Climb (Watopia):
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Bealach na Ba / Col du Télégraphe
 DTSTART:20261203
 DTEND:20261204
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261203@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-03\n\n• Daily Climb (Watopia):
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Old la Honda / Col du Télégraphe
 DTSTART:20261204
 DTEND:20261205
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261204@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-04\n\n• Daily Climb (Watopia):
@@ -62,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Madone / Col du Télégraphe
 DTSTART:20261205
 DTEND:20261206
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261205@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-05\n\n• Daily Climb (Watopia):
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col du Tourmalet / Col du Télégraphe
 DTSTART:20261206
 DTEND:20261207
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261206@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-06\n\n• Daily Climb (Watopia):
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cote de Pike / Col du Télégraphe
 DTSTART:20261207
 DTEND:20261208
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261207@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-07\n\n• Daily Climb (Watopia):
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Puy de Dome / Col du Télégraphe
 DTSTART:20261208
 DTEND:20261209
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261208@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-08\n\n• Daily Climb (Watopia):
@@ -114,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de Platzerwasel / Col du Télégraphe
 DTSTART:20261209
 DTEND:20261210
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261209@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-09\n\n• Daily Climb (Watopia):
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Old Willunga Hill / Col du Télégraphe
 DTSTART:20261210
 DTEND:20261211
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261210@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-10\n\n• Daily Climb (Watopia):
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Laguna Negra / Col du Télégraphe
 DTSTART:20261211
 DTEND:20261212
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261211@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-11\n\n• Daily Climb (Watopia):
@@ -153,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Crow Road / Col du Télégraphe
 DTSTART:20261212
 DTEND:20261213
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261212@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-12\n\n• Daily Climb (Watopia):
@@ -167,7 +167,7 @@ SUMMARY:[Zwift Climb Portal] Col de Peyresourde (Avajan) / Col du Télégr
  aphe
 DTSTART:20261213
 DTEND:20261214
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261213@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-13\n\n• Daily Climb (Watopia):
@@ -180,7 +180,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Pla d'Adet / Col du Télégraphe
 DTSTART:20261214
 DTEND:20261215
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261214@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-14\n\n• Daily Climb (Watopia):
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Côte des Forche / Col du Télégraphe
 DTSTART:20261215
 DTEND:20261216
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261215@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-15\n\n• Daily Climb (Watopia):
@@ -206,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col du Rosier / Col du Télégraphe
 DTSTART:20261216
 DTEND:20261217
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261216@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-16\n\n• Daily Climb (Watopia):
@@ -219,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Isola 2000 / Col du Télégraphe
 DTSTART:20261217
 DTEND:20261218
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261217@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-17\n\n• Daily Climb (Watopia):
@@ -232,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Couillole / Col du Télégraphe
 DTSTART:20261218
 DTEND:20261219
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261218@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-18\n\n• Daily Climb (Watopia):
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Turbie/Col d'Eze / Col du Télégraphe
 DTSTART:20261219
 DTEND:20261220
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261219@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-19\n\n• Daily Climb (Watopia):
@@ -258,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Gotthard Pass / Col du Télégraphe
 DTSTART:20261220
 DTEND:20261221
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261220@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-20\n\n• Daily Climb (Watopia):
@@ -271,7 +271,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Oude Kwaremont / Col du Télégraphe
 DTSTART:20261221
 DTEND:20261222
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261221@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-21\n\n• Daily Climb (Watopia):
@@ -284,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Poggio / Col du Télégraphe
 DTSTART:20261222
 DTEND:20261223
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261222@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-22\n\n• Daily Climb (Watopia):
@@ -297,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Alto de Patios / Col du Télégraphe
 DTSTART:20261223
 DTEND:20261224
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261223@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-23\n\n• Daily Climb (Watopia):
@@ -310,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Hardknott Pass / Col du Télégraphe
 DTSTART:20261224
 DTEND:20261225
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261224@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-24\n\n• Daily Climb (Watopia):
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Rocacorba / Col du Télégraphe
 DTSTART:20261225
 DTEND:20261226
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261225@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-25\n\n• Daily Climb (Watopia):
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Super Planche / Col du Télégraphe
 DTSTART:20261226
 DTEND:20261227
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261226@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-26\n\n• Daily Climb (Watopia):
@@ -349,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Lagos de Covadonga / Col du Télégraphe
 DTSTART:20261227
 DTEND:20261228
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261227@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-27\n\n• Daily Climb (Watopia):
@@ -362,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cote de Domancy / Col du Télégraphe
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261228@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-28\n\n• Daily Climb (Watopia):
@@ -375,7 +375,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Croix de Fer / Col du Télégraphe
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261229@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-29\n\n• Daily Climb (Watopia):
@@ -389,7 +389,7 @@ SUMMARY:[Zwift Climb Portal] Col du Galibier (Valloire) / Col du Télégra
  phe
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261230@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-30\n\n• Daily Climb (Watopia):
@@ -402,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Mûr De Bretagne / Col du Télégraphe
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20261231@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2026-12-31\n\n• Daily Climb (Watopia):
@@ -415,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Norton Summit / Old Willunga Hill
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270101@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-01\n\n• Daily Climb (Watopia):
@@ -428,7 +428,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cipressa / Old Willunga Hill
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270102@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-02\n\n• Daily Climb (Watopia):
@@ -441,7 +441,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Poggio / Old Willunga Hill
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270103@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-03\n\n• Daily Climb (Watopia):
@@ -454,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Trollstigen / Old Willunga Hill
 DTSTART:20270104
 DTEND:20270105
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270104@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-04\n\n• Daily Climb (Watopia):
@@ -467,7 +467,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Coll d'Ordino / Old Willunga Hill
 DTSTART:20270105
 DTEND:20270106
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270105@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-05\n\n• Daily Climb (Watopia):
@@ -480,7 +480,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col des Aravis / Old Willunga Hill
 DTSTART:20270106
 DTEND:20270107
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270106@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-06\n\n• Daily Climb (Watopia):
@@ -493,7 +493,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col d'Aspin / Old Willunga Hill
 DTSTART:20270107
 DTEND:20270108
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270107@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-07\n\n• Daily Climb (Watopia):
@@ -507,7 +507,7 @@ SUMMARY:[Zwift Climb Portal] Col du Galibier (Lautaret) / Old Willunga Hil
  l
 DTSTART:20270108
 DTEND:20270109
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270108@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-08\n\n• Daily Climb (Watopia):
@@ -520,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Mt Fuji / Old Willunga Hill
 DTSTART:20270109
 DTEND:20270110
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270109@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-09\n\n• Daily Climb (Watopia):
@@ -533,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Mt Hamilton / Old Willunga Hill
 DTSTART:20270110
 DTEND:20270111
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270110@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-10\n\n• Daily Climb (Watopia):
@@ -546,7 +546,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Oude Kwaremont / Old Willunga Hill
 DTSTART:20270111
 DTEND:20270112
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270111@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-11\n\n• Daily Climb (Watopia):
@@ -559,7 +559,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Hautacam / Old Willunga Hill
 DTSTART:20270112
 DTEND:20270113
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270112@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-12\n\n• Daily Climb (Watopia):
@@ -572,7 +572,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Madeleine / Old Willunga Hill
 DTSTART:20270113
 DTEND:20270114
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270113@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-13\n\n• Daily Climb (Watopia):
@@ -586,7 +586,7 @@ SUMMARY:[Zwift Climb Portal] Col de la Croix Saint-Robert / Old Willunga H
  ill
 DTSTART:20270114
 DTEND:20270115
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270114@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-14\n\n• Daily Climb (Watopia):
@@ -599,7 +599,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Laguna Negra / Old Willunga Hill
 DTSTART:20270115
 DTEND:20270116
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270115@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-15\n\n• Daily Climb (Watopia):
@@ -612,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Lagos de Covadonga / Old Willunga Hill
 DTSTART:20270116
 DTEND:20270117
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270116@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-16\n\n• Daily Climb (Watopia):
@@ -625,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cote de Trebiac / Old Willunga Hill
 DTSTART:20270117
 DTEND:20270118
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270117@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-17\n\n• Daily Climb (Watopia):
@@ -638,7 +638,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Crow Road / Old Willunga Hill
 DTSTART:20270118
 DTEND:20270119
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270118@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-18\n\n• Daily Climb (Watopia):
@@ -651,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Puy de Dome / Old Willunga Hill
 DTSTART:20270119
 DTEND:20270120
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270119@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-19\n\n• Daily Climb (Watopia):
@@ -664,7 +664,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Gotthard Pass / Old Willunga Hill
 DTSTART:20270120
 DTEND:20270121
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270120@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-20\n\n• Daily Climb (Watopia):
@@ -677,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Côte des Forche / Old Willunga Hill
 DTSTART:20270121
 DTEND:20270122
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270121@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-21\n\n• Daily Climb (Watopia):
@@ -690,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Old la Honda / Old Willunga Hill
 DTSTART:20270122
 DTEND:20270123
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270122@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-22\n\n• Daily Climb (Watopia):
@@ -703,7 +703,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col du Télégraphe / Old Willunga Hill
 DTSTART:20270123
 DTEND:20270124
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270123@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-23\n\n• Daily Climb (Watopia):
@@ -716,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Mûr De Bretagne / Old Willunga Hill
 DTSTART:20270124
 DTEND:20270125
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270124@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-24\n\n• Daily Climb (Watopia):
@@ -729,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Côte de la Redoute / Old Willunga Hill
 DTSTART:20270125
 DTEND:20270126
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270125@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-25\n\n• Daily Climb (Watopia):
@@ -742,7 +742,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Cheddar Gorge / Old Willunga Hill
 DTSTART:20270126
 DTEND:20270127
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270126@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-26\n\n• Daily Climb (Watopia):
@@ -755,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] La Super Planche / Old Willunga Hill
 DTSTART:20270127
 DTEND:20270128
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270127@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-27\n\n• Daily Climb (Watopia):
@@ -768,7 +768,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Montée du Chinaillon / Old Willunga Hill
 DTSTART:20270128
 DTEND:20270129
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270128@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-28\n\n• Daily Climb (Watopia):
@@ -781,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de la Couillole / Old Willunga Hill
 DTSTART:20270129
 DTEND:20270130
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270129@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-29\n\n• Daily Climb (Watopia):
@@ -794,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Bealach na Ba / Old Willunga Hill
 DTSTART:20270130
 DTEND:20270131
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270130@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-30\n\n• Daily Climb (Watopia):
@@ -807,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb Portal] Col de Platzerwasel / Old Willunga Hill
 DTSTART:20270131
 DTEND:20270201
-DTSTAMP:20261208T055824Z
+DTSTAMP:20261209T031603Z
 UID:zwift-climb-consolidated-20270131@climbportal
 CATEGORIES:Zwift,Cycling
 DESCRIPTION:Zwift Climb Portal - 2027-01-31\n\n• Daily Climb (Watopia):

@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Montée du Chinaillon - Daily Climb (Watopia)
 DTSTART:20261201
 DTEND:20261202
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261201-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Montée du Chinaillon\nType: Daily Climb\n
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261201
 DTEND:20261202
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261201-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cipressa - Daily Climb (Watopia)
 DTSTART:20261202
 DTEND:20261203
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261202-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cipressa\nType: Daily Climb\nWorld: Watopi
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261202
 DTEND:20261203
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261202-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Bealach na Ba - Daily Climb (Watopia)
 DTSTART:20261203
 DTEND:20261204
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261203-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Bealach na Ba\nType: Daily Climb\nWorld: W
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261203
 DTEND:20261204
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261203-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -85,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old la Honda - Daily Climb (Watopia)
 DTSTART:20261204
 DTEND:20261205
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261204-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Old la Honda\nType: Daily Climb\nWorld: Wa
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261204
 DTEND:20261205
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261204-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Madone - Daily Climb (Watopia)
 DTSTART:20261205
 DTEND:20261206
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261205-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Madone\nType: Daily Climb\nWorld
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261205
 DTEND:20261206
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261205-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -135,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Tourmalet - Daily Climb (Watopia)
 DTSTART:20261206
 DTEND:20261207
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261206-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col du Tourmalet\nType: Daily Climb\nWorld
@@ -147,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261206
 DTEND:20261207
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261206-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cote de Pike - Daily Climb (Watopia)
 DTSTART:20261207
 DTEND:20261208
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261207-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cote de Pike\nType: Daily Climb\nWorld: Wa
@@ -172,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261207
 DTEND:20261208
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261207-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Puy de Dome - Daily Climb (Watopia)
 DTSTART:20261208
 DTEND:20261209
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261208-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Puy de Dome\nType: Daily Climb\nWorld: Wat
@@ -197,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261208
 DTEND:20261209
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261208-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -210,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de Platzerwasel - Daily Climb (Watopia)
 DTSTART:20261209
 DTEND:20261210
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261209-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de Platzerwasel\nType: Daily Climb\nWo
@@ -222,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261209
 DTEND:20261210
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261209-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -235,7 +235,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Daily Climb (Watopia)
 DTSTART:20261210
 DTEND:20261211
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261210-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Daily Climb\nWorl
@@ -247,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261210
 DTEND:20261211
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261210-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -260,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] La Laguna Negra - Daily Climb (Watopia)
 DTSTART:20261211
 DTEND:20261212
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261211-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: La Laguna Negra\nType: Daily Climb\nWorld:
@@ -272,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261211
 DTEND:20261212
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261211-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -285,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Crow Road - Daily Climb (Watopia)
 DTSTART:20261212
 DTEND:20261213
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261212-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Crow Road\nType: Daily Climb\nWorld: Watop
@@ -297,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261212
 DTEND:20261213
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261212-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -310,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de Peyresourde (Avajan) - Daily Climb (Watopia)
 DTSTART:20261213
 DTEND:20261214
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261213-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de Peyresourde (Avajan)\nType: Daily C
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261213
 DTEND:20261214
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261213-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Pla d'Adet - Daily Climb (Watopia)
 DTSTART:20261214
 DTEND:20261215
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261214-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Pla d'Adet\nType: Daily Climb\nWorld: Wato
@@ -348,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261214
 DTEND:20261215
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261214-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -361,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Côte des Forche - Daily Climb (Watopia)
 DTSTART:20261215
 DTEND:20261216
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261215-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Côte des Forche\nType: Daily Climb\nWorld
@@ -373,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261215
 DTEND:20261216
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261215-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -386,7 +386,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Rosier - Daily Climb (Watopia)
 DTSTART:20261216
 DTEND:20261217
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261216-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col du Rosier\nType: Daily Climb\nWorld: W
@@ -398,7 +398,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261216
 DTEND:20261217
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261216-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -411,7 +411,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Isola 2000 - Daily Climb (Watopia)
 DTSTART:20261217
 DTEND:20261218
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261217-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Isola 2000\nType: Daily Climb\nWorld: Wato
@@ -423,7 +423,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261217
 DTEND:20261218
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261217-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -436,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Couillole - Daily Climb (Watopia)
 DTSTART:20261218
 DTEND:20261219
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261218-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Couillole\nType: Daily Climb\nWo
@@ -448,7 +448,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261218
 DTEND:20261219
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261218-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -461,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] La Turbie/Col d'Eze - Daily Climb (Watopia)
 DTSTART:20261219
 DTEND:20261220
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261219-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: La Turbie/Col d'Eze\nType: Daily Climb\nWo
@@ -473,7 +473,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261219
 DTEND:20261220
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261219-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -486,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Gotthard Pass - Daily Climb (Watopia)
 DTSTART:20261220
 DTEND:20261221
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261220-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Gotthard Pass\nType: Daily Climb\nWorld: W
@@ -498,7 +498,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261220
 DTEND:20261221
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261220-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -511,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Oude Kwaremont - Daily Climb (Watopia)
 DTSTART:20261221
 DTEND:20261222
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261221-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Oude Kwaremont\nType: Daily Climb\nWorld: 
@@ -523,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261221
 DTEND:20261222
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261221-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -536,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Poggio - Daily Climb (Watopia)
 DTSTART:20261222
 DTEND:20261223
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261222-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Poggio\nType: Daily Climb\nWorld: Watopia
@@ -548,7 +548,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261222
 DTEND:20261223
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261222-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -561,7 +561,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Alto de Patios - Daily Climb (Watopia)
 DTSTART:20261223
 DTEND:20261224
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261223-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Alto de Patios\nType: Daily Climb\nWorld: 
@@ -573,7 +573,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261223
 DTEND:20261224
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261223-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -586,7 +586,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Hardknott Pass - Daily Climb (Watopia)
 DTSTART:20261224
 DTEND:20261225
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261224-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Hardknott Pass\nType: Daily Climb\nWorld: 
@@ -598,7 +598,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261224
 DTEND:20261225
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261224-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -611,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Rocacorba - Daily Climb (Watopia)
 DTSTART:20261225
 DTEND:20261226
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261225-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Rocacorba\nType: Daily Climb\nWorld: Watop
@@ -623,7 +623,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261225
 DTEND:20261226
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261225-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -636,7 +636,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] La Super Planche - Daily Climb (Watopia)
 DTSTART:20261226
 DTEND:20261227
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261226-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: La Super Planche\nType: Daily Climb\nWorld
@@ -649,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261226
 DTEND:20261227
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261226-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -662,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Lagos de Covadonga - Daily Climb (Watopia)
 DTSTART:20261227
 DTEND:20261228
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261227-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Lagos de Covadonga\nType: Daily Climb\nWor
@@ -674,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261227
 DTEND:20261228
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261227-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -687,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cote de Domancy - Daily Climb (Watopia)
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261228-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cote de Domancy\nType: Daily Climb\nWorld:
@@ -699,7 +699,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261228
 DTEND:20261229
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261228-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -712,7 +712,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Croix de Fer - Daily Climb (Watopia)
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261229-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Croix de Fer\nType: Daily Climb
@@ -725,7 +725,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261229
 DTEND:20261230
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261229-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -738,7 +738,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Galibier (Valloire) - Daily Climb (Watopia)
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261230-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col du Galibier (Valloire)\nType: Daily Cl
@@ -751,7 +751,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261230
 DTEND:20261231
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261230-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -764,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Mûr De Bretagne - Daily Climb (Watopia)
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261231-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Mûr De Bretagne\nType: Daily Climb\nWorld
@@ -776,7 +776,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Climb of the Month (France)
 DTSTART:20261231
 DTEND:20270101
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20261231-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Climb of the Mo
@@ -789,7 +789,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Norton Summit - Daily Climb (Watopia)
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270101-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Norton Summit\nType: Daily Climb\nWorld: W
@@ -801,7 +801,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270101
 DTEND:20270102
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270101-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -813,7 +813,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cipressa - Daily Climb (Watopia)
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270102-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cipressa\nType: Daily Climb\nWorld: Watopi
@@ -825,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270102
 DTEND:20270103
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270102-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -837,7 +837,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Poggio - Daily Climb (Watopia)
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270103-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Poggio\nType: Daily Climb\nWorld: Watopia
@@ -849,7 +849,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270103
 DTEND:20270104
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270103-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -861,7 +861,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Trollstigen - Daily Climb (Watopia)
 DTSTART:20270104
 DTEND:20270105
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270104-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Trollstigen\nType: Daily Climb\nWorld: Wat
@@ -873,7 +873,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270104
 DTEND:20270105
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270104-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -885,7 +885,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Coll d'Ordino - Daily Climb (Watopia)
 DTSTART:20270105
 DTEND:20270106
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270105-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Coll d'Ordino\nType: Daily Climb\nWorld: W
@@ -897,7 +897,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270105
 DTEND:20270106
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270105-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -909,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col des Aravis - Daily Climb (Watopia)
 DTSTART:20270106
 DTEND:20270107
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270106-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col des Aravis\nType: Daily Climb\nWorld: 
@@ -921,7 +921,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270106
 DTEND:20270107
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270106-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -933,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col d'Aspin - Daily Climb (Watopia)
 DTSTART:20270107
 DTEND:20270108
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270107-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col d'Aspin\nType: Daily Climb\nWorld: Wat
@@ -945,7 +945,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270107
 DTEND:20270108
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270107-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -957,7 +957,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Galibier (Lautaret) - Daily Climb (Watopia)
 DTSTART:20270108
 DTEND:20270109
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270108-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col du Galibier (Lautaret)\nType: Daily Cl
@@ -970,7 +970,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270108
 DTEND:20270109
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270108-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -982,7 +982,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Mt Fuji - Daily Climb (Watopia)
 DTSTART:20270109
 DTEND:20270110
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270109-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Mt Fuji\nType: Daily Climb\nWorld: Watopia
@@ -994,7 +994,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270109
 DTEND:20270110
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270109-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1006,7 +1006,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Mt Hamilton - Daily Climb (Watopia)
 DTSTART:20270110
 DTEND:20270111
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270110-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Mt Hamilton\nType: Daily Climb\nWorld: Wat
@@ -1018,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270110
 DTEND:20270111
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270110-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1030,7 +1030,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Oude Kwaremont - Daily Climb (Watopia)
 DTSTART:20270111
 DTEND:20270112
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270111-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Oude Kwaremont\nType: Daily Climb\nWorld: 
@@ -1042,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270111
 DTEND:20270112
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270111-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1054,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Hautacam - Daily Climb (Watopia)
 DTSTART:20270112
 DTEND:20270113
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270112-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Hautacam\nType: Daily Climb\nWorld: Watopi
@@ -1066,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270112
 DTEND:20270113
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270112-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1078,7 +1078,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Madeleine - Daily Climb (Watopia)
 DTSTART:20270113
 DTEND:20270114
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270113-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Madeleine\nType: Daily Climb\nWo
@@ -1090,7 +1090,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270113
 DTEND:20270114
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270113-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1102,7 +1102,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Croix Saint-Robert - Daily Climb (Watopia)
 DTSTART:20270114
 DTEND:20270115
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270114-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Croix Saint-Robert\nType: Daily 
@@ -1115,7 +1115,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270114
 DTEND:20270115
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270114-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1127,7 +1127,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] La Laguna Negra - Daily Climb (Watopia)
 DTSTART:20270115
 DTEND:20270116
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270115-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: La Laguna Negra\nType: Daily Climb\nWorld:
@@ -1139,7 +1139,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270115
 DTEND:20270116
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270115-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1151,7 +1151,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Lagos de Covadonga - Daily Climb (Watopia)
 DTSTART:20270116
 DTEND:20270117
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270116-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Lagos de Covadonga\nType: Daily Climb\nWor
@@ -1163,7 +1163,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270116
 DTEND:20270117
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270116-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1175,7 +1175,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cote de Trebiac - Daily Climb (Watopia)
 DTSTART:20270117
 DTEND:20270118
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270117-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cote de Trebiac\nType: Daily Climb\nWorld:
@@ -1187,7 +1187,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270117
 DTEND:20270118
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270117-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1199,7 +1199,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Crow Road - Daily Climb (Watopia)
 DTSTART:20270118
 DTEND:20270119
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270118-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Crow Road\nType: Daily Climb\nWorld: Watop
@@ -1211,7 +1211,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270118
 DTEND:20270119
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270118-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1223,7 +1223,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Puy de Dome - Daily Climb (Watopia)
 DTSTART:20270119
 DTEND:20270120
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270119-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Puy de Dome\nType: Daily Climb\nWorld: Wat
@@ -1235,7 +1235,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270119
 DTEND:20270120
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270119-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1247,7 +1247,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Gotthard Pass - Daily Climb (Watopia)
 DTSTART:20270120
 DTEND:20270121
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270120-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Gotthard Pass\nType: Daily Climb\nWorld: W
@@ -1259,7 +1259,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270120
 DTEND:20270121
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270120-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1271,7 +1271,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Côte des Forche - Daily Climb (Watopia)
 DTSTART:20270121
 DTEND:20270122
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270121-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Côte des Forche\nType: Daily Climb\nWorld
@@ -1283,7 +1283,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270121
 DTEND:20270122
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270121-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1295,7 +1295,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old la Honda - Daily Climb (Watopia)
 DTSTART:20270122
 DTEND:20270123
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270122-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Old la Honda\nType: Daily Climb\nWorld: Wa
@@ -1307,7 +1307,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270122
 DTEND:20270123
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270122-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1319,7 +1319,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col du Télégraphe - Daily Climb (Watopia)
 DTSTART:20270123
 DTEND:20270124
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270123-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col du Télégraphe\nType: Daily Climb\nWo
@@ -1331,7 +1331,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270123
 DTEND:20270124
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270123-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1343,7 +1343,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Mûr De Bretagne - Daily Climb (Watopia)
 DTSTART:20270124
 DTEND:20270125
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270124-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Mûr De Bretagne\nType: Daily Climb\nWorld
@@ -1355,7 +1355,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270124
 DTEND:20270125
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270124-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1367,7 +1367,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Côte de la Redoute - Daily Climb (Watopia)
 DTSTART:20270125
 DTEND:20270126
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270125-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Côte de la Redoute\nType: Daily Climb\nWo
@@ -1379,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270125
 DTEND:20270126
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270125-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1391,7 +1391,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Cheddar Gorge - Daily Climb (Watopia)
 DTSTART:20270126
 DTEND:20270127
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270126-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Cheddar Gorge\nType: Daily Climb\nWorld: W
@@ -1403,7 +1403,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270126
 DTEND:20270127
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270126-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1415,7 +1415,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] La Super Planche - Daily Climb (Watopia)
 DTSTART:20270127
 DTEND:20270128
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270127-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: La Super Planche\nType: Daily Climb\nWorld
@@ -1428,7 +1428,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270127
 DTEND:20270128
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270127-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1440,7 +1440,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Montée du Chinaillon - Daily Climb (Watopia)
 DTSTART:20270128
 DTEND:20270129
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270128-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Montée du Chinaillon\nType: Daily Climb\n
@@ -1452,7 +1452,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270128
 DTEND:20270129
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270128-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1464,7 +1464,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de la Couillole - Daily Climb (Watopia)
 DTSTART:20270129
 DTEND:20270130
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270129-365@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de la Couillole\nType: Daily Climb\nWo
@@ -1476,7 +1476,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270129
 DTEND:20270130
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270129-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1488,7 +1488,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Bealach na Ba - Daily Climb (Watopia)
 DTSTART:20270130
 DTEND:20270131
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270130-363@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Bealach na Ba\nType: Daily Climb\nWorld: W
@@ -1500,7 +1500,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270130
 DTEND:20270131
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270130-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
@@ -1512,7 +1512,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Col de Platzerwasel - Daily Climb (Watopia)
 DTSTART:20270131
 DTEND:20270201
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270131-364@climbportal
 CATEGORIES:Zwift,Cycling,Daily Climb
 DESCRIPTION:Zwift Climb Portal: Col de Platzerwasel\nType: Daily Climb\nWo
@@ -1524,7 +1524,7 @@ BEGIN:VEVENT
 SUMMARY:[Zwift Climb] Old Willunga Hill - Climb of the Month (France)
 DTSTART:20270131
 DTEND:20270201
-DTSTAMP:20261208T055823Z
+DTSTAMP:20261209T031602Z
 UID:zwift-climb-20270131-366@climbportal
 CATEGORIES:Zwift,Cycling,Climb of the Month
 DESCRIPTION:Zwift Climb Portal: Old Willunga Hill\nType: Climb of the Mont
